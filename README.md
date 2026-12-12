@@ -68,6 +68,19 @@ Website, Facebook ad]
 ### Week 5 — [email marketing]
 - [Compiling an email list for email marketing campaigns]
 
+
+The project presentation
+https://drive.google.com/drive/folders/1OtClLUmMNShiTFSqRlEzM3Ejcql6XS37?usp=sharing
+social media for project
+Facebook
+https://www.facebook.com/share/1EA2RrNnSY/
+Instagram
+https://www.instagram.com/krustykrabrest?knvt=MWZwcnQxMWpmOWwyZQ==
+tiktok
+https://www.tiktok.com/@krustykrab1?_r=1&_t=ZS-9C9775Ul0nW
+linked in 
+https://www.linkedin.com/company/krusty-krab26/
+
   ## KPIs:
 ## 1 - Customer Retention Rate: The percentage of customers who visit the restaurant again within a month or a quarter.
 ## 2 - Net Promoter Score (NPS): A measure of how willing customers are to recommend the restaurant to their friends and family.
